@@ -1,4 +1,4 @@
-# trackd.one – Privacy-friendly Analytics for TYPO3
+# trackd.one Analytics for TYPO3
 
 Adds the [trackd.one](https://trackd.one) tracking script to your TYPO3 site via TypoScript — no Fluid
 template editing. Cookieless: no cookies, no local storage, no fingerprinting; hosted in the EU.
@@ -13,14 +13,18 @@ card: https://trackd.one/app/register. Add your site as a **website** in the das
 
 ## Install
 
-- **Classic installation (Extension Manager):** Admin Tools → Extensions → *Upload Extension* →
-  `trackd_analytics.zip`, then activate it. Keep the file name `trackd_analytics.zip` — TYPO3 derives the
-  extension key from it. TYPO3 13.4 answers every upload with "Extension … is not available" while
-  *Install extensions automatically after download from TER or file upload* (Extension Configuration → extensionmanager) is on: turn it
-  off, upload again and activate the extension in the list — or unpack the ZIP to
-  `typo3conf/ext/trackd_analytics/`.
-- **Composer installation:** unpack the ZIP into a folder of your project (e.g. `packages/trackd_analytics/`),
-  add it as a path repository and run `composer require mignuti/typo3-trackd-analytics:@dev`.
+In the TER as [`trackd_analytics`](https://extensions.typo3.org/extension/trackd_analytics) and on
+[Packagist](https://packagist.org/packages/mignuti/typo3-trackd-analytics).
+
+- **Composer (recommended):** `composer require mignuti/typo3-trackd-analytics` in your project folder
+  (TYPO3 11.5/12 in Composer mode: then `vendor/bin/typo3 extension:setup`).
+- **Without Composer:** Admin Tools → Extensions → *Get Extensions* → search for `trackd_analytics` → install
+  (the first time, *Update now* loads the extension list, which takes a few minutes).
+- **ZIP upload:** download https://trackd.one/downloads/trackd_analytics.zip and upload it under Admin Tools →
+  Extensions → *Upload Extension*, then activate it. Keep the file name — TYPO3 derives the extension key from
+  it. TYPO3 13.4 answers every upload with "Extension … is not available" while *Install extensions
+  automatically after download from TER or file upload* (Extension Configuration → extensionmanager) is on:
+  turn it off, upload again and activate the extension in the list — or use *Get Extensions*.
 
 ## Set up
 
