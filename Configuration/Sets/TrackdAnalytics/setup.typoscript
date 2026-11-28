@@ -1,0 +1,3 @@
+# Site set (TYPO3 13.4+): the same TypoScript as the static template; the site settings of this set are
+# available as constants ({$plugin.tx_trackdanalytics.*}).
+@import 'EXT:trackd_analytics/Configuration/TypoScript/setup.typoscript'

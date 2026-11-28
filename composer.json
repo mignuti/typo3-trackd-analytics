@@ -1,0 +1,35 @@
+{
+  "name": "mignuti/typo3-trackd-analytics",
+  "type": "typo3-cms-extension",
+  "description": "trackd.one Analytics - Cookieless, privacy-friendly web analytics for TYPO3 (no cookies, no local storage, no fingerprinting, EU-hosted). Adds the trackd.one tracking script via a site set or static TypoScript template.",
+  "keywords": [
+    "TYPO3",
+    "extension",
+    "analytics",
+    "web analytics",
+    "privacy",
+    "GDPR",
+    "cookieless",
+    "site set"
+  ],
+  "homepage": "https://trackd.one/en/docs/typo3/",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Mignuti Media",
+      "homepage": "https://trackd.one"
+    }
+  ],
+  "support": {
+    "docs": "https://trackd.one/en/docs/typo3/",
+    "email": "trackdone@mignuti.com"
+  },
+  "require": {
+    "typo3/cms-core": "^11.5 || ^12.4 || ^13.4 || ^14.3"
+  },
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "trackd_analytics"
+    }
+  }
+}

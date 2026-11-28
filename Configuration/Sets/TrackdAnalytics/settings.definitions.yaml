@@ -1,0 +1,24 @@
+categories:
+  trackdAnalytics: ~
+
+settings:
+  plugin.tx_trackdanalytics.websiteId:
+    default: ''
+    type: string
+    category: trackdAnalytics
+  plugin.tx_trackdanalytics.vitals:
+    default: false
+    type: bool
+    category: trackdAnalytics
+  plugin.tx_trackdanalytics.heatmap:
+    default: false
+    type: bool
+    category: trackdAnalytics
+  plugin.tx_trackdanalytics.excludeBackendUsers:
+    default: true
+    type: bool
+    category: trackdAnalytics
+  plugin.tx_trackdanalytics.excludeFrontendUsers:
+    default: false
+    type: bool
+    category: trackdAnalytics

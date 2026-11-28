@@ -1,0 +1,16 @@
+plugin.tx_trackdanalytics {
+    # cat=trackd.one/enable/010; type=string; label=Website ID: From the trackd.one dashboard → Website → Settings → Install (format xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)
+    websiteId =
+
+    # cat=trackd.one/enable/020; type=boolean; label=Web Vitals: Measure load times of real visits (LCP, INP, CLS, FCP, TTFB)
+    vitals = 0
+
+    # cat=trackd.one/enable/030; type=boolean; label=Heatmaps: Record aggregated click positions (no link to visitors)
+    heatmap = 0
+
+    # cat=trackd.one/enable/040; type=boolean; label=Do not count logged-in backend users: Editors and admins previewing the site are not counted
+    excludeBackendUsers = 1
+
+    # cat=trackd.one/enable/050; type=boolean; label=Do not count logged-in frontend users
+    excludeFrontendUsers = 0
+}
