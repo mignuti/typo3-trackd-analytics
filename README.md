@@ -54,6 +54,11 @@ In the TER as [`trackd_analytics`](https://extensions.typo3.org/extension/trackd
 counted. Revenue (e.g. from a cart extension) can be sent with `trackd.revenue(amount, currency, orderId)` —
 see https://trackd.one/docs/revenue/.
 
+**Content Security Policy (TYPO3 12.3+):** with the frontend CSP enabled (feature
+`security.frontend.enforceContentSecurityPolicy` or a site `csp.yaml`), the extension adds `https://trackd.one` to
+`script-src` and `connect-src` of the frontend via `Configuration/ContentSecurityPolicies.php` (since 1.1.3).
+If you send your own CSP header from the web server, add `https://trackd.one` to both directives yourself.
+
 ## Privacy
 
 Mention trackd.one in your site's privacy policy; the data processing agreement is part of the trackd.one
