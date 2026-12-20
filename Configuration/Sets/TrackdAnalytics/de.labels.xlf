@@ -47,6 +47,10 @@
         <source>Do not count logged-in frontend users</source>
         <target>Angemeldete Frontend-Benutzer nicht zählen</target>
       </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_trackdanalytics.excludeFrontendUsers">
+        <source>Visitors logged in with a frontend user account (e.g. members) are not counted.</source>
+        <target>Besucher, die mit einem Frontend-Benutzerkonto angemeldet sind (z. B. Mitglieder), werden nicht gezählt.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

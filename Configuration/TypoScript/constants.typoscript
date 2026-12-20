@@ -11,6 +11,6 @@ plugin.tx_trackdanalytics {
     # cat=trackd.one/enable/040; type=boolean; label=Do not count logged-in backend users: Editors and admins previewing the site are not counted
     excludeBackendUsers = 1
 
-    # cat=trackd.one/enable/050; type=boolean; label=Do not count logged-in frontend users
+    # cat=trackd.one/enable/050; type=boolean; label=Do not count logged-in frontend users: Visitors logged in with a frontend user account (e.g. members) are not counted
     excludeFrontendUsers = 0
 }

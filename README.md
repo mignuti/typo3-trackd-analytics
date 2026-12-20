@@ -3,7 +3,7 @@
 Adds the [trackd.one](https://trackd.one) tracking script to your TYPO3 site via TypoScript — no Fluid
 template editing. Cookieless: no cookies, no local storage, no fingerprinting; hosted in the EU.
 
-Compatible with **TYPO3 11.5, 12.4, 13.4 and 14.3** (tested on 12.4, 13.4 and 14.3). License: GPL-2.0-or-later.
+Compatible with **TYPO3 11.5, 12.4, 13.4 and 14.3** (tested on 12.4, 13.4 and 14.3; 11.5 is ELTS-only and untested). License: GPL-2.0-or-later.
 
 ## Requirements
 

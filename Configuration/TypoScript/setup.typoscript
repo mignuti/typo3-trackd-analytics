@@ -1,9 +1,19 @@
 # trackd.one tracking script (https://trackd.one/t.js — no cookies, no local storage, no fingerprinting) at the
-# end of <body>. Only rendered once a website ID is set (constants are substituted before the condition is
-# evaluated, so an empty ID skips the tag entirely). t.js itself ignores a malformed ID and sends nothing.
-[ '{$plugin.tx_trackdanalytics.websiteId}' != '' ]
+# end of <body>. Only rendered with a valid website ID (UUID, any case): the check is a stdWrap "if", not a
+# TypoScript condition, so whatever the constant contains (quotes, brackets …) cannot break the expression.
 page.footerData.1702 = COA
 page.footerData.1702 {
+    if {
+        value = valid
+        equals = {$plugin.tx_trackdanalytics.websiteId}
+        equals.trim = 1
+        equals.replacement.10 {
+            search = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
+            replace = valid
+            useRegExp = 1
+        }
+    }
+
     10 = TEXT
     10.value = <script defer src="https://trackd.one/t.js" data-website="
 
@@ -28,7 +38,6 @@ page.footerData.1702 {
     60 = TEXT
     60.value = ></script>
 }
-[END]
 
 # Editors and admins (logged in to the backend, e.g. while previewing) are not counted.
 [ '{$plugin.tx_trackdanalytics.excludeBackendUsers}' == '1' && backend.user.isLoggedIn ]

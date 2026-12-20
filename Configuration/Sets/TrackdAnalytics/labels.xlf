@@ -36,6 +36,9 @@
       <trans-unit id="settings.plugin.tx_trackdanalytics.excludeFrontendUsers">
         <source>Do not count logged-in frontend users</source>
       </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_trackdanalytics.excludeFrontendUsers">
+        <source>Visitors logged in with a frontend user account (e.g. members) are not counted.</source>
+      </trans-unit>
     </body>
   </file>
 </xliff>
