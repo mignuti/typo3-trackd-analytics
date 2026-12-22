@@ -14,6 +14,22 @@ settings:
     default: false
     type: bool
     category: trackdAnalytics
+  plugin.tx_trackdanalytics.autoOutbound:
+    default: false
+    type: bool
+    category: trackdAnalytics
+  plugin.tx_trackdanalytics.autoDownloads:
+    default: false
+    type: bool
+    category: trackdAnalytics
+  plugin.tx_trackdanalytics.autoNotFound:
+    default: false
+    type: bool
+    category: trackdAnalytics
+  plugin.tx_trackdanalytics.autoScroll:
+    default: false
+    type: bool
+    category: trackdAnalytics
   plugin.tx_trackdanalytics.excludeBackendUsers:
     default: true
     type: bool

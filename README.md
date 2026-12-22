@@ -7,7 +7,7 @@ Compatible with **TYPO3 11.5, 12.4, 13.4 and 14.3** (tested on 12.4, 13.4 and 14
 
 ## Requirements
 
-A trackd.one account — every new account starts with a free 7-day trial of all Business features, no credit
+A trackd.one account — every new account starts with a free 30-day trial of all Business features, no credit
 card: https://trackd.one/app/register. Add your site as a **website** in the dashboard and copy its
 **Website ID** from Website → Settings → Install.
 
@@ -41,6 +41,10 @@ In the TER as [`trackd_analytics`](https://extensions.typo3.org/extension/trackd
 | Website ID | — | required; without it nothing is added |
 | Web Vitals | off | load times of real visits (`data-vitals="true"`) |
 | Heatmaps | off | aggregated click positions (`data-heatmap="true"`) |
+| Outbound links | off | clicks on links to other websites (event `outbound_click`, `data-auto="outbound"`) |
+| File downloads | off | clicks on links to files such as PDF or ZIP (event `file_download`, `data-auto="downloads"`) |
+| 404 pages | off | pages that were not found (event `not_found`, `data-auto="404"`); recognised in Chrome, Edge and Firefox |
+| Scroll depth | off | how far visitors scroll: 25, 50, 75 and 100 % (event `scroll_depth`, `data-auto="scroll"`); up to four events per pageview count towards your event quota |
 | Do not count logged-in backend users | on | editors / admins previewing the site are not counted |
 | Do not count logged-in frontend users | off | |
 
@@ -51,7 +55,8 @@ In the TER as [`trackd_analytics`](https://extensions.typo3.org/extension/trackd
 
 `setup.typoscript` appends `<script defer src="https://trackd.one/t.js" data-website="…">` to
 `page.footerData` once a website ID is set. Visitors with Do Not Track or Global Privacy Control are not
-counted. Revenue (e.g. from a cart extension) can be sent with `trackd.revenue(amount, currency, orderId)` —
+counted. The automatic events (since 1.2.0) are combined into one attribute, e.g. `data-auto="outbound,404"`.
+Revenue (e.g. from a cart extension) can be sent with `trackd.revenue(amount, currency, orderId)` —
 see https://trackd.one/docs/revenue/.
 
 **Content Security Policy (TYPO3 12.3+):** with the frontend CSP enabled (feature
@@ -64,5 +69,10 @@ If you send your own CSP header from the web server, add `https://trackd.one` to
 Mention trackd.one in your site's privacy policy; the data processing agreement is part of the trackd.one
 terms (https://trackd.one/legal/avv/). Whether you need consent is your assessment as the operator — see
 https://trackd.one/docs/privacy-gdpr/.
+
+## Changelog
+
+- **1.2.0:** new optional automatic events (outbound links, file downloads, 404 pages, scroll depth), off by
+  default.
 
 Docs: https://trackd.one/docs/typo3/ · trackdone@mignuti.com

@@ -8,6 +8,18 @@ plugin.tx_trackdanalytics {
     # cat=trackd.one/enable/030; type=boolean; label=Heatmaps: Record aggregated click positions (no link to visitors)
     heatmap = 0
 
+    # cat=trackd.one/enable/032; type=boolean; label=Outbound links: Count clicks on links to other websites (event outbound_click)
+    autoOutbound = 0
+
+    # cat=trackd.one/enable/034; type=boolean; label=File downloads: Count clicks on links to files such as PDF or ZIP (event file_download)
+    autoDownloads = 0
+
+    # cat=trackd.one/enable/036; type=boolean; label=404 pages: Count pages that were not found (event not_found). Recognised in Chrome, Edge and Firefox
+    autoNotFound = 0
+
+    # cat=trackd.one/enable/038; type=boolean; label=Scroll depth: Count how far visitors scroll: 25, 50, 75 and 100 % (event scroll_depth). Up to four events per pageview count towards your event quota
+    autoScroll = 0
+
     # cat=trackd.one/enable/040; type=boolean; label=Do not count logged-in backend users: Editors and admins previewing the site are not counted
     excludeBackendUsers = 1
 

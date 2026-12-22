@@ -35,6 +35,32 @@ page.footerData.1702 {
     50.noTrimWrap = | ||
     50.if.isTrue = {$plugin.tx_trackdanalytics.heatmap}
 
+    # Automatic events (data-auto, fixed order outbound,downloads,404,scroll): every enabled part starts with a
+    # comma; stdWrap then drops the whole attribute when nothing is enabled (required), cuts the first comma
+    # (substring) and wraps the list. Never an empty attribute, never a leading, trailing or double comma.
+    55 = COA
+    55 {
+        10 = TEXT
+        10.value = ,outbound
+        10.if.isTrue = {$plugin.tx_trackdanalytics.autoOutbound}
+
+        20 = TEXT
+        20.value = ,downloads
+        20.if.isTrue = {$plugin.tx_trackdanalytics.autoDownloads}
+
+        30 = TEXT
+        30.value = ,404
+        30.if.isTrue = {$plugin.tx_trackdanalytics.autoNotFound}
+
+        40 = TEXT
+        40.value = ,scroll
+        40.if.isTrue = {$plugin.tx_trackdanalytics.autoScroll}
+
+        stdWrap.required = 1
+        stdWrap.substring = 1
+        stdWrap.noTrimWrap = | data-auto="|"|
+    }
+
     60 = TEXT
     60.value = ></script>
 }

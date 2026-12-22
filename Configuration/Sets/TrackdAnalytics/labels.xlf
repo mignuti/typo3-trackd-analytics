@@ -27,6 +27,30 @@
       <trans-unit id="settings.description.plugin.tx_trackdanalytics.heatmap">
         <source>Record aggregated click positions (no link to visitors).</source>
       </trans-unit>
+      <trans-unit id="settings.plugin.tx_trackdanalytics.autoOutbound">
+        <source>Outbound links</source>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_trackdanalytics.autoOutbound">
+        <source>Count clicks on links to other websites (event outbound_click).</source>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_trackdanalytics.autoDownloads">
+        <source>File downloads</source>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_trackdanalytics.autoDownloads">
+        <source>Count clicks on links to files such as PDF or ZIP (event file_download).</source>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_trackdanalytics.autoNotFound">
+        <source>404 pages</source>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_trackdanalytics.autoNotFound">
+        <source>Count pages that were not found (event not_found). Recognised in Chrome, Edge and Firefox.</source>
+      </trans-unit>
+      <trans-unit id="settings.plugin.tx_trackdanalytics.autoScroll">
+        <source>Scroll depth</source>
+      </trans-unit>
+      <trans-unit id="settings.description.plugin.tx_trackdanalytics.autoScroll">
+        <source>Count how far visitors scroll: 25, 50, 75 and 100 % (event scroll_depth). Up to four events per pageview count towards your event quota.</source>
+      </trans-unit>
       <trans-unit id="settings.plugin.tx_trackdanalytics.excludeBackendUsers">
         <source>Do not count logged-in backend users</source>
       </trans-unit>
